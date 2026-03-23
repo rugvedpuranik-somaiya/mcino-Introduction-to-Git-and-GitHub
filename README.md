@@ -12,5 +12,7 @@ Input:
 Output
    simple interest = p*t*r
 ```
+This is third change
+This is a change from bug-fix-revert branch.
 
 _© 2022 XYZ, Inc._
